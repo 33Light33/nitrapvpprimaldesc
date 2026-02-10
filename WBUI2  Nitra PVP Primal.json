@@ -1,0 +1,72 @@
+{
+	"WBUI2":
+	{
+		"settings":
+		{
+			"openbutton": 1,
+			"hideicon": false,
+			"hideiconafter": 1,
+			"iconurl": "",
+			"disableicontext": false,
+			"iconposition": 1,
+			"icontextcolor": 0,
+			"openonstart": true,
+			"openonstartonlynewplayers": false,
+			"updateinterval": 12
+		},
+		"tabs": [
+			{
+				"layout": 2,
+				"buttontext": "<TextStyle.Red> Welcome </>",
+				"imageurl": "https://images5.alphacoders.com/740/740577.png",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Welcome On Light's servers </>",
+						"text": "\r\n\r\nHi, all Community has been a close-knit community of gamers since January 2016. 1 Owner 4 Admins to help you ingame and on discord. System ticket on discord.\r\n\r\n\r\n\r\n          1. F1 to open this menu.\r\n          2. Shop & Kits in F2, for console players go tab shop.\r\n          3. Join the discord for all details - infos - news.\r\n          4. Link Donate to buy points.\r\n          5. To find dinos go in your inventory/map/open finder.\r\n"
+					},
+					{
+						"title": "<TextStyle.Blue> Settings </>",
+						"text": "\r\n\r\n          ● XP: x10, Harvest: x500, Taming: x20\r\n          ● Breed x10, Gestation: x10, Egg Hatch: x10\r\n          ● Player Level: 100\r\n          ● Level Wild 300\r\n          ● Keep all your Stuff on Death with (Death Inventory Keeper)\r\n"
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "<TextStyle.Red> Rules </>",
+				"imageurl": "https://i.imgur.com/YqOg6z4.jpg",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Rules </>",
+						"text": "\r\n\r\n\r\n\r\n\r\n1. Do not undermesh, glitch, exploit, insults, racism, abuse or cheat.\r\n2. Forbidden to spam foundations to excess. (This applies to all structures). 9 Platforms ocean per tribe.\r\n3. Don't build too close to another base.\r\n4. Generated boss dinos are 'FORBIDDEN' in other players' bases. if I have a report with proof first a warn after a ban.\r\n5. Your inventory will not be replaced if it is lost. As such please make BPs of any items, clone all your tames and soultrap them and put ALL in a DS VAULT.\r\n6. Forbidden to block your base with war generator and protect your stuff or !!!!! RIP ALL YOUR STRUCTURES !!!!!.\r\n7. Don’t use Ark Data to transfert your dinos and stuffs between cluster. NO REFUND.\r\n8. Forbidden on setting up a personal store trade/sell or give dinos and ruin players' gaming experience ... Rip structures.\r\n9. Put a dino tracker inside your dinos to recover them if they disappear on the map or in the mesh I won't join for that anymore. \r\n10. You must to wait 24H to raid the same tribe."
+					}
+				]
+			},
+			{
+				"layout": 1,
+				"buttontext": "<TextStyle.Red> Donation </>",
+				"imageurl": "https://images5.alphacoders.com/740/740577.png",
+				"content": [
+					{
+						"title": "<TextStyle.Blue> Donation </>",
+						"text": "  \r\n    \r\n By default, you start with 0 points and you have 30 points every 20 minutes.\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n     After a purchase wait 10 sec to get your VIP pack.\r\n     After a wipe you start Automatically with your Vip pack.\r\n     All donations allow to keep the server alive and to buy new plugins.\r\n\r\n\r\n     To find your EOSID open your inventory and click on AAT Menu."
+					}
+				]
+			}
+		],
+		"links": [
+			{
+				"text": "<TextStyle.Violet> Discord </>",
+				"url": "https://discord.gg/ck53jj2EB5"
+			},
+			{
+				"text": "<TextStyle.Yellow> Donate Kits </>",
+				"url": "https://light.tip4serv.com/category/primal-descended-1"
+			},
+			{
+				"text": "<TextStyle.Yellow> Donate Dinos </>",
+				"url": "https://light.tip4serv.com/category/dino-primal-descended"
+			}
+		],
+		"version": 2
+	}
+}
